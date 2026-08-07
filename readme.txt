@@ -1,0 +1,1 @@
+To run the caterpillar game / program, you can simply download the the whole source code in the "projects folder". Look for the "caterpillar_game.exe" and double click or run it in your platform. 
